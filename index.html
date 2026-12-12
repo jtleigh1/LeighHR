@@ -74,6 +74,7 @@
   .hero-eyebrow { font-size: 0.75rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 1.5rem; opacity: 0; animation: fadeUp 0.8s 0.2s forwards; }
   .hero-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.8rem, 4vw, 4rem); font-weight: 300; line-height: 1.15; color: var(--white); margin-bottom: 1rem; opacity: 0; animation: fadeUp 0.8s 0.4s forwards; }
   .hero-title em { font-style: italic; color: var(--gold); }
+  @media (min-width: 1200px) { .hero-title { font-size: clamp(2.4rem, calc((50vw - 272px) / 9.1), 4rem); } .hero-title .nw { white-space: nowrap; } }
   .hero-tagline { font-size: 1rem; font-weight: 300; color: rgba(255,255,255,0.7); line-height: 1.7; margin-bottom: 2.5rem; max-width: 380px; opacity: 0; animation: fadeUp 0.8s 0.6s forwards; }
   .hero-divider { width: 50px; height: 1px; background: var(--gold); margin-bottom: 2.5rem; opacity: 0; animation: fadeUp 0.8s 0.5s forwards; }
   .hero-cta { display: inline-flex; align-items: center; gap: 0.8rem; background: var(--gold); color: var(--white); text-decoration: none; padding: 1rem 2rem; font-size: 0.85rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; transition: all 0.3s; opacity: 0; animation: fadeUp 0.8s 0.8s forwards; width: fit-content; }
@@ -208,7 +209,7 @@
 <section id="home">
   <div class="hero-left">
     <div class="hero-eyebrow">Fractional CHRO</div>
-    <h1 class="hero-title">Senior HR Leadership<br>That Takes Ownership.<br><em>Right-Sized<br>to Your Business.</em></h1>
+    <h1 class="hero-title"><span class="nw">Senior HR Leadership</span><br><span class="nw">That Takes Ownership.</span><br><em>Right-Sized<br>to Your Business.</em></h1>
     <div class="hero-divider"></div>
     <p class="hero-tagline"><strong>Employers:</strong> I step in as your senior HR executive &mdash; fractional, interim, or project-based &mdash; so growing organizations get strategic HR leadership without the full-time cost.</p>
     <p class="hero-tagline" style="margin-top:1rem;"><strong>Employees:</strong> I step in as your HR advocate behind the scenes, supporting you in navigating workplace conflict.</p>
